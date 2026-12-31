@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Film stock</title>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-art" aria-hidden="true"></div>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="eyebrow">Private collection</p>
+      <h1>Film stock</h1>
+      <div class="search-box">
+        <input id="search" type="search" placeholder="Search title, actor, genre, universe…" autocomplete="off">
+        <ul id="suggest" class="suggest" hidden></ul>
+      </div>
+      <div class="filters">
+        <label class="pill">
+          <span>IMDb score</span>
+          <select id="score">
+            <option value="">Any score</option>
+            <option value="8">8 and up</option>
+            <option value="7">7 and up</option>
+            <option value="6">6 and up</option>
+            <option value="none">No single score</option>
+          </select>
+        </label>
+        <label class="pill">
+          <span>Type of film</span>
+          <select id="genre">
+            <option value="">Any type</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <p class="counts" id="counts"></p>
+
+    <div class="mobile-sort">
+      <button type="button" class="sort" data-sort="title">Title <span class="arrow">↕</span></button>
+      <button type="button" class="sort" data-sort="year">Year <span class="arrow">↕</span></button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>
+              <button type="button" class="sort" data-sort="title">Title <span class="arrow">↕</span></button>
+            </th>
+            <th>
+              <button type="button" class="sort" data-sort="year">Year <span class="arrow">↕</span></button>
+            </th>
+            <th>
+              <button type="button" class="sort" data-sort="genre">Genre <span class="arrow">↕</span></button>
+            </th>
+            <th>
+              <button type="button" class="sort" data-sort="leads">Lead actors <span class="arrow">↕</span></button>
+            </th>
+            <th>
+              <button type="button" class="sort" data-sort="imdb">IMDb <span class="arrow">↕</span></button>
+            </th>
+            <th>
+              <button type="button" class="sort" data-sort="find">Find it here <span class="arrow">↕</span></button>
+            </th>
+          </tr>
+        </thead>
+        <tbody id="list"></tbody>
+      </table>
+      <p id="empty" class="empty" hidden>No titles match this search.</p>
+    </div>
+    <div class="more-wrap" id="more-wrap" hidden>
+      <button type="button" id="more">Show 25 more</button>
+    </div>
+  </main>
+  <script src="films.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
