@@ -7176,36 +7176,35 @@
     },
     {
       "id": "t202",
-      "title": "Starship Troopers",
+      "title": "Starship Troopers 3: Marauder",
       "kind": "film",
-      "format": "unknown",
+      "format": "DVD",
       "shelf": "Shelf 3",
       "find": "Shelf 3 back",
       "options": [
         {
-          "imdbId": "tt0120201",
-          "imdbTitle": "Starship Troopers",
-          "year": 1997,
-          "imdbScore": 7.3,
-          "imdbUrl": "https://www.imdb.com/title/tt0120201/",
+          "imdbId": "tt0844760",
+          "imdbTitle": "Starship Troopers 3: Marauder",
+          "year": 2008,
+          "imdbScore": 3.9,
+          "imdbUrl": "https://www.imdb.com/title/tt0844760/",
           "genres": [
             "Action",
-            "Adventure",
             "Sci-Fi"
           ],
-          "description": "Starship Troopers is a 1997 American science fiction action film directed by Paul Verhoeven and written by Edward Neumeier, based on the 1959 novel by Robert A. Heinlein. Set in the 23rd century, the story follows teenager Johnny Rico and his comrades as they serve in the military of the United Citizen Federation, an Earth-based world government engaged in an interstellar war against an alien species known as the...",
+          "description": "Starship Troopers 3: Marauder is a 2008 American military science fiction film written and directed by Edward Neumeier and starring Casper Van Dien, who returned as Johnny Rico from the original film, along with Jolene Blalock and Boris Kodjoe. It is a sequel to Starship Troopers (1997) and Starship Troopers 2: Hero of the Federation (2004), and is the third installment in the Starship Troopers franchise.",
           "leads": [
             "Casper Van Dien",
-            "Denise Richards",
-            "Dina Meyer"
+            "Jolene Blalock",
+            "Boris Kodjoe"
           ]
         }
       ],
-      "description": "Starship Troopers is a 1997 American science fiction action film directed by Paul Verhoeven and written by Edward Neumeier, based on the 1959 novel by Robert A. Heinlein. Set in the 23rd century, the story follows teenager Johnny Rico and his comrades as they serve in the military of the United Citizen Federation, an Earth-based world government engaged in an interstellar war against an alien species known as the...",
+      "description": "Starship Troopers 3: Marauder is a 2008 American military science fiction film written and directed by Edward Neumeier and starring Casper Van Dien, who returned as Johnny Rico from the original film, along with Jolene Blalock and Boris Kodjoe. It is a sequel to Starship Troopers (1997) and Starship Troopers 2: Hero of the Federation (2004), and is the third installment in the Starship Troopers franchise.",
       "leads": [
         "Casper Van Dien",
-        "Denise Richards",
-        "Dina Meyer"
+        "Jolene Blalock",
+        "Boris Kodjoe"
       ]
     },
     {
@@ -7443,6 +7442,38 @@
         "George Clooney",
         "Tilda Swinton",
         "Tom Wilkinson"
+      ]
+    },
+    {
+      "id": "t262",
+      "title": "Booksmart",
+      "kind": "film",
+      "format": "Blu-ray",
+      "shelf": "Shelf 3",
+      "find": "Shelf 3 back",
+      "options": [
+        {
+          "imdbId": "tt1489887",
+          "imdbTitle": "Booksmart",
+          "year": 2019,
+          "imdbScore": 7.1,
+          "imdbUrl": "https://www.imdb.com/title/tt1489887/",
+          "genres": [
+            "Comedy"
+          ],
+          "description": "Booksmart is a 2019 American coming-of-age comedy film directed by Olivia Wilde and written by Emily Halpern, Sarah Haskins, Susanna Fogel, and Katie Silberman. It stars Beanie Feldstein and Kaitlyn Dever as two graduating high school girls who set out to finally break the rules and party on their last day of classes.",
+          "leads": [
+            "Beanie Feldstein",
+            "Kaitlyn Dever",
+            "Jessica Williams"
+          ]
+        }
+      ],
+      "description": "Booksmart is a 2019 American coming-of-age comedy film directed by Olivia Wilde and written by Emily Halpern, Sarah Haskins, Susanna Fogel, and Katie Silberman. It stars Beanie Feldstein and Kaitlyn Dever as two graduating high school girls who set out to finally break the rules and party on their last day of classes.",
+      "leads": [
+        "Beanie Feldstein",
+        "Kaitlyn Dever",
+        "Jessica Williams"
       ]
     },
     {
